@@ -2,9 +2,8 @@
 __pycache__/
 *.pyc
 
-# ML artifacts
-*.pkl
-
+# Dataset
+server/models/assets/datasets/
 
 # Jupyter
 .ipynb_checkpoints/

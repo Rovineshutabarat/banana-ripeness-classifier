@@ -1,7 +1,7 @@
 "use client";
 
-import React, { useState } from "react";
 import { AlertCircle, Check, Leaf, Upload } from "lucide-react";
+import React, { useState } from "react";
 
 type Result = {
   prediction: string;
@@ -68,7 +68,6 @@ export default function BananaClassifier() {
       }
 
       const data = await res.json();
-      console.log(data);
       setResult({
         prediction: data.predicted_label,
         confidence: data.confidence,
@@ -95,7 +94,7 @@ export default function BananaClassifier() {
             </div>
             <div>
               <h1 className="text-2xl font-bold text-amber-900">
-                Banana Classifier
+                Banana Ripeness Classifier
               </h1>
               <p className="text-sm text-amber-700">
                 Klasifikasi Tingkat Kematangan Pisang dengan KNN
@@ -214,22 +213,22 @@ export default function BananaClassifier() {
                       </p>
                     </div>
 
-                    {/*<div className="bg-amber-50 rounded-lg p-4 border border-amber-200">*/}
-                    {/*  <p className="font-bold text-amber-600 mb-1 uppercase tracking-wide">*/}
-                    {/*    AKURASI MODEL*/}
-                    {/*  </p>*/}
-                    {/*  <div className="flex items-center gap-3">*/}
-                    {/*    <div className="flex-1 bg-amber-200 rounded-full h-3 overflow-hidden">*/}
-                    {/*      <div*/}
-                    {/*        className="h-full bg-gradient-to-r from-yellow-400 to-yellow-600 transition-all duration-500"*/}
-                    {/*        style={{ width: `${result.confidence * 100}%` }}*/}
-                    {/*      ></div>*/}
-                    {/*    </div>*/}
-                    {/*    <span className="text-lg font-bold text-amber-900 min-w-fit">*/}
-                    {/*      {result.confidence * 100}%*/}
-                    {/*    </span>*/}
-                    {/*  </div>*/}
-                    {/*</div>*/}
+                    <div className="bg-amber-50 rounded-lg p-4 border border-amber-200">
+                      <p className="font-bold text-amber-600 mb-1 uppercase tracking-wide">
+                        AKURASI MODEL
+                      </p>
+                      <div className="flex items-center gap-3">
+                        <div className="flex-1 bg-amber-200 rounded-full h-3 overflow-hidden">
+                          <div
+                            className="h-full bg-gradient-to-r from-yellow-400 to-yellow-600 transition-all duration-500"
+                            style={{ width: `${result.confidence * 100}%` }}
+                          ></div>
+                        </div>
+                        <span className="text-lg font-bold text-amber-900 min-w-fit">
+                          {result.confidence * 100}%
+                        </span>
+                      </div>
+                    </div>
                   </div>
 
                   <button
@@ -290,7 +289,9 @@ export default function BananaClassifier() {
 
       <footer className="border-t border-amber-100 bg-amber-950/5 mt-12 py-8">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 text-center">
-          <p className="text-amber-700 text-sm">© 2025 Banana Classifier.</p>
+          <p className="text-amber-700 text-sm">
+            © 2026 Banana Ripeness Classifier.
+          </p>
         </div>
       </footer>
     </main>
